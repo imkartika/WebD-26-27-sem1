@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title> FORMS ATTRIBUTES AND INPUT VALIDATION</title> 
+        </head>
+    <body>
+        <p> NAME:KARTIKA MOGHA
+            ADM NO:2026B02310081
+        </p>
+        <H1>WEB DESIGNING ASSIGNMENT 17 (FORM)</H1>
+        <form action valid="submit.php"
+        method="'post">
+    <p>
+        <input type="text" placeholder="FULL NAME:"required>
+    </p>
+<p>
+    <input type="text" placeholder="ENTER YOUR COLLEGE MAIL:"required>
+    </p>
+<p>
+    <input type="number" placeholder="ENTER YOUR MOBILE NUMBER:" pattern[0,9]{10}" title="enter exactly 10 digit numberrequired>
+</p>
+<p>
+    <input type="password placeholder="MIN 6 CHARACTER PASSWORD:" minimumlength="6"required>
+    </p>
+    <p>
+        <input type="number" name="age" placeholder="Age(17-35)"
+        min=""17 max="35" required>
+    </p>
+    <p>
+    <button type="submit"> register</button>
+    </p>
+
+</form>
+    </body>
+</html>
