@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title>assignment11: accessible page</title> 
+        </head>
+    <body>
+        <p> NAME:KARTIKA MOGHA<BR>
+            ADM NO:2026B02310081
+        </p>
+        <H1>WEB DESIGNING ASSIGNMENT 11</H1>
+         <!-- Skip Link -->
+    <a href="#main-content">Skip to main content</a>
+
+    <!-- Navigation Links -->
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a>
+        <a href="#help">Help</a>
+    </nav>
+
+    <!-- Main Content with Proper Heading -->
+    <main id="main-content">
+        <h1>Accessible Page</h1>
+
+        <!-- Image with Alt Text and ARIA-labeled Close Button -->
+        <div>
+            <img src="banner.jpg" alt="Descriptive banner image" width="200" height="25">
+            <button type="button" aria-label="Close">X</button>
+        </div>
+
+        <br>
+
+        <!-- Accessible Search Input -->
+        <form role="search">
+            <label for="search">Search:</label>
+            <input type="text" id="search" name="search" aria-label="Search">
+        </form>
+    </main>
+
+</body>
+</html>
