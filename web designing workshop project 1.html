@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<title>SHE HER | AI & Digital Safety</title>
+
+<style>
+
+/* BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --pink: #f7a9c4;
+    --light-pink: #fff0f5;
+    --dark-pink: #831843;
+    --soft-pink: #ffe0eb;
+    --white: #ffffff;
+    --text: #3f2631;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--light-pink);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* TOP BANNER */
+
+.top-note {
+    background-color: var(--dark-pink);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--dark-pink);
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--pink);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--dark-pink);
+}
+
+.menu-check {
+    display: none;
+}
+
+.menu-label {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+    color: var(--dark-pink);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 540px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #ffe0eb, #fff5f8);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-tag {
+    color: var(--dark-pink);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    color: #4a2032;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--dark-pink);
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: var(--dark-pink);
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background-color: #ad245d;
+    transform: translateY(-3px);
+}
+
+/* COMMON SECTION SETTINGS */
+
+section {
+    padding: 75px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading p {
+    color: var(--dark-pink);
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    color: var(--dark-pink);
+}
+
+.section-heading .description {
+    color: #765563;
+    letter-spacing: 0;
+    font-weight: normal;
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+/* DIGITAL THREATS */
+
+.threats {
+    background-color: white;
+}
+
+.threat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.threat-card {
+    background-color: var(--light-pink);
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #f5c5d7;
+    transition: 0.3s;
+}
+
+.threat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(131,24,67,0.12);
+}
+
+.card-icon {
+    width: 45px;
+    height: 45px;
+    background-color: var(--dark-pink);
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.threat-card h3 {
+    color: var(--dark-pink);
+    margin-bottom: 10px;
+}
+
+.threat-card p {
+    font-size: 14px;
+    color: #624653;
+}
+
+/* AI AWARENESS */
+
+.ai-section {
+    background: linear-gradient(120deg, #ffe4ed, #fff7fa);
+}
+
+.ai-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.ai-box {
+    background-color: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(131,24,67,0.08);
+}
+
+.ai-box h3 {
+    color: var(--dark-pink);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.ai-box p {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.ai-highlight {
+    background-color: var(--dark-pink);
+    color: white;
+    padding: 35px;
+    border-radius: 18px;
+}
+
+.ai-highlight h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.ai-highlight p {
+    font-size: 15px;
+}
+
+/* SAFETY CHECKLIST */
+
+.safety {
+    background-color: white;
+}
+
+.safety-list {
+    max-width: 800px;
+    margin: auto;
+}
+
+.safety-item {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    background-color: var(--light-pink);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border-left: 5px solid var(--dark-pink);
+}
+
+.check-number {
+    background-color: var(--dark-pink);
+    color: white;
+    min-width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.safety-item h3 {
+    color: var(--dark-pink);
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.safety-item p {
+    font-size: 14px;
+}
+
+/* COMPARISON TABLE */
+
+.comparison {
+    background-color: #fff0f5;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background-color: var(--dark-pink);
+    color: white;
+    padding: 17px;
+}
+
+td {
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid #f4d1df;
+}
+
+tr:hover {
+    background-color: #fff5f8;
+}
+
+/* HELP SECTION */
+
+.help {
+    background-color: white;
+}
+
+.help-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.help-card {
+    background-color: var(--light-pink);
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #f3c6d7;
+}
+
+.help-card h3 {
+    color: var(--dark-pink);
+    margin-bottom: 10px;
+}
+
+.help-card p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.help-card a {
+    color: var(--dark-pink);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.help-card a:hover {
+    text-decoration: underline;
+}
+
+/* FAQ SECTION */
+
+.faq {
+    background-color: #fff0f5;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border-left: 4px solid var(--dark-pink);
+}
+
+.faq-item h3 {
+    color: var(--dark-pink);
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.faq-item p {
+    font-size: 14px;
+}
+
+/* CONTACT / FEEDBACK SECTION */
+
+.contact {
+    background: linear-gradient(120deg, #ffe0eb, #fff5f8);
+}
+
+.contact-box {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(131,24,67,0.08);
+}
+
+.contact-box label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+    color: var(--dark-pink);
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e8b4c8;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.contact-box textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-box button {
+    margin-top: 20px;
+    background-color: var(--dark-pink);
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-box button:hover {
+    background-color: #ad245d;
+}
+
+.form-note {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #765563;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .threat-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-label {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 20px 0 5px;
+        gap: 15px;
+    }
+
+    .menu-check:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .hero {
+        padding: 75px 7%;
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .threat-grid,
+    .ai-content,
+    .help-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-box {
+        padding: 25px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BANNER -->
+
+<div class="top-note">
+    SHE HER — DIGITAL SAFETY & AWARENESS
+</div>
+
+<!-- NAVIGATION -->
+
+<header>
+
+<nav class="navbar">
+
+    <a href="#home" class="logo">
+        SHE <span>HER</span>
+    </a>
+
+    <input type="checkbox" id="menu" class="menu-check">
+
+    <label for="menu" class="menu-label">☰</label>
+
+    <div class="nav-links">
+        <a href="#threats">Digital Threats</a>
+        <a href="#ai">AI Awareness</a>
+        <a href="#safety">Stay Protected</a>
+        <a href="#help">Get Help</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+</nav>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+
+        <a href="#threats" class="main-btn">
+            Explore Digital Safety
+        </a>
+
+    </div>
+
+</section>
+
+<!-- DIGITAL THREATS -->
+
+<section class="threats" id="threats">
+
+    <div class="section-heading">
+
+        <p>KNOW THE RISKS</p>
+
+        <h2>Digital Threats Every Woman Should Know</h2>
+
+        <p class="description">
+            Understanding online threats is the first step
+            towards protecting yourself.
+        </p>
+
+    </div>
+
+    <div class="threat-grid">
+
+        <div class="threat-card">
+            <div class="card-icon">01</div>
+            <h3>Deepfakes</h3>
+            <p>
+                AI can create fake images, videos and audio
+                that look or sound real. Such content can
+                be misused to mislead or harass people.
+            </p>
+        </div>
+
+        <div class="threat-card">
+            <div class="card-icon">02</div>
+            <h3>Cyberstalking</h3>
+            <p>
+                Repeated unwanted online messages, monitoring
+                or tracking that makes someone feel unsafe
+                or uncomfortable.
+            </p>
+        </div>
+
+        <div class="threat-card">
+            <div class="card-icon">03</div>
+            <h3>Phishing</h3>
+            <p>
+                Fake emails, messages or websites designed
+                to trick people into sharing passwords,
+                personal details or financial information.
+            </p>
+        </div>
+
+        <div class="threat-card">
+            <div class="card-icon">04</div>
+            <h3>Account Hacking</h3>
+            <p>
+                Someone gaining unauthorised access to
+                another person's social media, email
+                or other online accounts.
+            </p>
+        </div>
+
+        <div class="threat-card">
+            <div class="card-icon">05</div>
+            <h3>Location Exposure</h3>
+            <p>
+                Sharing personal location information
+                publicly can reveal where someone lives,
+                studies or spends time.
+            </p>
+        </div>
+
+        <div class="threat-card">
+            <div class="card-icon">06</div>
+            <h3>Online Harassment</h3>
+            <p>
+                Threatening, insulting, bullying or
+                repeatedly sending unwanted messages
+                through digital platforms.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- AI AWARENESS -->
+
+<section class="ai-section" id="ai">
+
+    <div class="section-heading">
+
+        <p>UNDERSTAND THE TECHNOLOGY</p>
+
+        <h2>Digital Awareness for Every Woman</h2>
+
+        <p class="description">
+            Artificial Intelligence is powerful.
+            Knowing how it works helps us use it responsibly.
+        </p>
+
+    </div>
+
+    <div class="ai-content">
+
+        <div class="ai-box">
+
+            <h3>What is Artificial Intelligence?</h3>
+
+            <p>
+                Artificial Intelligence, also called AI,
+                is a technology that allows computers to
+                perform tasks that normally require human
+                intelligence.
+            </p>
+
+            <p>
+                AI can recognise images, understand language,
+                generate content and make predictions.
+            </p>
+
+            <p>
+                Examples include chatbots, voice assistants,
+                image generators and recommendation systems.
+            </p>
+
+        </div>
+
+        <div class="ai-highlight">
+
+            <h3>AI: Opportunity or Threat?</h3>
+
+            <p>
+                AI can help women learn new skills, build
+                careers, create content and access information.
+            </p>
+
+            <br>
+
+            <p>
+                However, the same technology can be misused
+                to create fake content, spread misinformation
+                and violate someone's privacy.
+            </p>
+
+            <br>
+
+            <p>
+                The solution is not to fear technology.
+                It is to understand it and use it wisely.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SAFETY CHECKLIST -->
+
+<section class="safety" id="safety">
+
+    <div class="section-heading">
+
+        <p>PROTECT YOURSELF</p>
+
+        <h2>Your Digital Safety Checklist</h2>
+
+        <p class="description">
+            Small habits can make a big difference
+            in your online security.
+        </p>
+
+    </div>
+
+    <div class="safety-list">
+
+        <div class="safety-item">
+            <div class="check-number">1</div>
+            <div>
+                <h3>Use Strong Passwords</h3>
+                <p>
+                    Create unique passwords for different
+                    accounts and avoid sharing them.
+                </p>
+            </div>
+        </div>
+
+        <div class="safety-item">
+            <div class="check-number">2</div>
+            <div>
+                <h3>Enable Two-Factor Authentication</h3>
+                <p>
+                    Add an extra security step to protect
+                    your online accounts.
+                </p>
+            </div>
+        </div>
+
+        <div class="safety-item">
+            <div class="check-number">3</div>
+            <div>
+                <h3>Think Before Sharing</h3>
+                <p>
+                    Avoid sharing private information,
+                    personal documents or live location
+                    publicly.
+                </p>
+            </div>
+        </div>
+
+        <div class="safety-item">
+            <div class="check-number">4</div>
+            <div>
+                <h3>Verify Unknown Links</h3>
+                <p>
+                    Do not click suspicious links or
+                    share OTPs and passwords with anyone.
+                </p>
+            </div>
+        </div>
+
+        <div class="safety-item">
+            <div class="check-number">5</div>
+            <div>
+                <h3>Check Your Privacy Settings</h3>
+                <p>
+                    Review who can see your posts,
+                    photos and personal information.
+                </p>
+            </div>
+        </div>
+
+        <div class="safety-item">
+            <div class="check-number">6</div>
+            <div>
+                <h3>Report Online Abuse</h3>
+                <p>
+                    Save relevant evidence and report
+                    abusive or suspicious behaviour
+                    through appropriate channels.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- COMPARISON TABLE -->
+
+<section class="comparison">
+
+    <div class="section-heading">
+
+        <p>LEARN THE DIFFERENCE</p>
+
+        <h2>Safe vs Unsafe Digital Habits</h2>
+
+    </div>
+
+    <div class="table-container">
+
+        <table>
+
+            <tr>
+                <th>Situation</th>
+                <th>Unsafe Habit</th>
+                <th>Safe Habit</th>
+            </tr>
+
+            <tr>
+                <td>Password</td>
+                <td>Using the same password everywhere</td>
+                <td>Using unique passwords</td>
+            </tr>
+
+            <tr>
+                <td>Unknown Links</td>
+                <td>Opening every link</td>
+                <td>Checking the source first</td>
+            </tr>
+
+            <tr>
+                <td>Social Media</td>
+                <td>Sharing private details publicly</td>
+                <td>Using privacy settings</td>
+            </tr>
+
+            <tr>
+                <td>OTP</td>
+                <td>Sharing OTP with others</td>
+                <td>Keeping OTP confidential</td>
+            </tr>
+
+            <tr>
+                <td>AI Content</td>
+                <td>Believing everything online</td>
+                <td>Verifying information</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+<!-- GET HELP -->
+
+<section class="help" id="help">
+
+    <div class="section-heading">
+
+        <p>YOU ARE NOT ALONE</p>
+
+        <h2>Where to Get Help in India</h2>
+
+        <p class="description">
+            If you face cybercrime or feel unsafe online,
+            these official resources can help.
+        </p>
+
+    </div>
+
+    <div class="help-grid">
+
+        <div class="help-card">
+
+            <h3>National Cyber Crime Portal</h3>
+
+            <p>
+                Official government portal for reporting
+                cybercrime complaints in India.
+            </p>
+
+            <a href="https://cybercrime.gov.in/"
+            target="_blank" rel="noopener noreferrer">
+                Visit Official Website
+            </a>
+
+        </div>
+
+        <div class="help-card">
+
+            <h3>Emergency Helpline - 112</h3>
+
+            <p>
+                India's emergency response number
+                for urgent assistance.
+            </p>
+
+            <a href="https://112.gov.in/"
+            target="_blank" rel="noopener noreferrer">
+                Visit Official Website
+            </a>
+
+        </div>
+
+        <div class="help-card">
+
+            <h3>National Commission for Women</h3>
+
+            <p>
+                Information and support related to
+                women's rights and complaints.
+            </p>
+
+            <a href="https://www.ncw.gov.in/"
+            target="_blank" rel="noopener noreferrer">
+                Visit Official Website
+            </a>
+
+        </div>
+
+        <div class="help-card">
+
+            <h3>CERT-In</h3>
+
+            <p>
+                India's national agency for responding
+                to cybersecurity incidents.
+            </p>
+
+            <a href="https://www.cert-in.org.in/"
+            target="_blank" rel="noopener noreferrer">
+                Visit Official Website
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAQ SECTION -->
+
+<section class="faq" id="faq">
+
+    <div class="section-heading">
+
+        <p>COMMON QUESTIONS</p>
+
+        <h2>Frequently Asked Questions</h2>
+
+    </div>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <h3>1. What should I do if someone misuses my photos?</h3>
+            <p>
+                Preserve relevant evidence, report the content
+                on the platform and consider filing a complaint
+                through the National Cyber Crime Portal.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>2. Can AI create fake videos?</h3>
+            <p>
+                Yes. Some AI tools can generate or alter videos
+                and audio. Always verify suspicious content
+                before believing or sharing it.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>3. Is sharing an OTP safe?</h3>
+            <p>
+                No. Never share your OTP with another person,
+                even if they claim to represent a bank
+                or an official organisation.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>4. How can I make my social media account safer?</h3>
+            <p>
+                Use a strong password, enable two-factor
+                authentication and regularly check your
+                privacy settings.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+
+    <div class="section-heading">
+
+        <p>YOUR VOICE MATTERS</p>
+
+        <h2>Share Your Thoughts</h2>
+
+       
+
+    </div>
+
+    <div class="contact-box">
+
+        <form action="#" method="get">
+
+            <label for="name">Your Name</label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+            >
+
+            <label for="email">Email Address</label>
+
+            <input
+                type="email"
+                id="email" name="email" placeholder="Enter your email"
+            >
+
+            <label for="message">Your Message</label>
+
+            <textarea
+                id="message"
+                name="message"
+                placeholder="Write your thoughts here..."
+            ></textarea>
+
+            <button type="submit">
+                Submit
+            </button>
+
+           
+
+        </form>
+
+    </div>
+
+</section>
+
+</body>
+</html>
