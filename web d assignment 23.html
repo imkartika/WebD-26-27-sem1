@@ -1,0 +1,220 @@
+<Doctype html>
+    <html lang="en">
+        <head>practical assesement 2<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image Gallery</title>
+  <style>
+    /* Global Reset & Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Header Styling */
+    header {
+      background-color: #1e293b;
+      color: #ffffff;
+      text-align: center;
+      padding: 2rem 1rem;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #cbd5e1;
+    }
+
+    /* Main Content Container */
+    main {
+      flex: 1;
+      max-width: 1200px;
+      width: 100%;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+
+    /* CSS Grid Gallery Layout */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    /* Gallery Card Styling */
+    .gallery-item {
+      background: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      outline: none;
+    }
+
+    /* Hover and Focus Effects */
+    .gallery-item:hover,
+    .gallery-item:focus {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .gallery-item:focus {
+      outline: 3px solid #3b82f6;
+    }
+
+    /* Image Width, Height, and Fit */
+    .gallery-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-item:hover img,
+    .gallery-item:focus img {
+      transform: scale(1.05);
+    }
+
+    /* Card Caption */
+    .caption {
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .category {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #3b82f6;
+      margin-bottom: 0.25rem;
+    }
+
+    .caption h3 {
+      font-size: 1.1rem;
+      color: #1e293b;
+    }
+
+    /* Footer Styling */
+    footer {
+      background-color: #1e293b;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      margin-top: auto;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+ <main>
+    <div class="gallery-grid">
+      
+      <!-- Nature 1 -->
+      <div class="gallery-item" tabindex="0">
+        <img src="https://unsplash.com" alt="Mountain valley at sunset">
+        <div class="caption">
+          <span class="category">Nature</span>
+          <h3>Yosemite Valley</h3>
+        </div>
+      </div>   <h1>Visual Showcase Gallery</h1>
+    <p>Exploring Nature, Technology, Travel, and Education</p>
+  </header>
+
+  <!-- Main Gallery Section -->
+  
+
+      <!-- Nature 2 -->
+      <div class="gallery-item" tabindex="0">
+        <img src="https://unsplash.com" alt="Sunlight streaming through forest trees">
+        <div class="caption">
+          <span class="category">Nature</span>
+          <h3>Sunlit Forest</h3>
+        </div>
+      </div>
+
+      <!-- Technology 1 -->
+      <div class="gallery-item" tabindex="0">
+        <img src="https://unsplash.com" alt="Close-up of a microchip circuit board">
+        <div class="caption">
+          <span class="category">Technology</span>
+          <h3>Modern Circuitry</h3>
+        </div>
+      </div>
+
+      <!-- Technology 2 -->
+      <div class="gallery-item" tabindex="0">
+        <img src="https://unsplash.com" alt="Laptop displaying programming code">
+        <div class="caption">
+          <span class="category">Technology</span>
+          <h3>Software Development</h3>
+        </div>
+      </div>
+
+      <!-- Travel 1 -->
+      <div class="gallery-item" tabindex="0">
+        <img src="https://unsplash.com" alt="Eiffel Tower in Paris">
+        <div class="caption">
+          <span class="category">Travel</span>
+          <h3>Parisian Skyline</h3>
+        </div>
+      </div>
+
+      <!-- Travel 2 -->
+      <div class="gallery-item" tabindex="0">
+        <img src="https://unsplash.com" alt="Tropical sandy beach and turquoise water">
+        <div class="caption">
+          <span class="category">Travel</span>
+          <h3>Tropical Coastline</h3>
+        </div>
+      </div>
+
+      <!-- Education 1 -->
+      <div class="gallery-item" tabindex="0">
+        <img src="https://unsplash.com" alt="Stack of books in a library">
+        <div class="caption">
+          <span class="category">Education</span>
+          <h3>University Library</h3>
+        </div>
+      </div>
+
+      <!-- Education 2 -->
+      <div class="gallery-item" tabindex="0">
+        <img src="https://unsplash.com" alt="Classroom desk with globe and study supplies">
+        <div class="caption">
+          <span class="category">Education</span>
+          <h3>Global Studies</h3>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2026 Visual Showcase Gallery. Built with HTML5 & CSS Grid.</p>
+  </footer>
+
+</body>
+</html>
