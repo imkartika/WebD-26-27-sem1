@@ -1,0 +1,243 @@
+<html>
+    <head>
+        <title> ABES ENGINERERING COLLEGE REGISTRATION 2026</title> 
+        </head>
+    <body>
+        <p> NAME:KARTIKA MOGHA <BR>
+            ADM NO:2026B02310081
+        </p>
+        <H1>WEB DESIGNING ASSIGNMENT 18 (MINI PROJECT)</H1>
+  <style>
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: WHITE;
+      color: BLACK;
+      margin: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .page-container {
+      width: 100%;
+      max-width: 750px;
+      border: 1px solid WHITE;
+      box-sizing: border-box;
+    }
+
+    header {
+      background-color:DARK PINK;
+      color: WHITE;
+      text-align: center;
+      padding: 22px 10px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+      letter-spacing: 0.5px;
+    }
+
+    main {
+      padding: 20px 150px 30px 150px;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 18px;
+      font-size: 13px;
+    }
+
+    caption {
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    th, td {
+      border: 1px solid WHITE;
+      padding: 6px 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: WHITE;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    fieldset {
+      border: 1px solid RED;
+      padding: 10px 12px 15px 12px;
+      margin: 0;
+    }
+
+    legend {
+      font-size: 12px;
+      padding: 0 4px;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    label {
+      display: block;
+      font-size: 12px;
+      margin-bottom: 2px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 210px;
+      padding: 3px;
+      border: 1px solid RED;
+      border-radius: 2px;
+      font-family: inherit;
+      font-size: 12px;
+    }
+
+    select {
+      padding: 2px 4px;
+      font-size: 12px;
+      border: 1px solid RED;
+      border-radius: 2px;
+      background-color:WHITE;
+    }
+
+    textarea {
+      width: 98%;
+      height: 55px;
+      resize: vertical;
+    }
+
+    button[type="submit"] {
+      padding: 3px 10px;
+      font-size: 12px;
+      background-color: WHITE;
+      border: 1px solid RED;
+      border-radius: 2px;
+      cursor: pointer;
+    }
+
+    button[type="submit"]:hover {
+      background-color: WHITE;
+    }
+
+    footer {
+      background-color: DARK PINK;
+      color: WHITE;
+      text-align: center;
+      padding: 8px;
+      font-size: 11px;
+    }
+
+    /* Responsive adjustment for smaller screens */
+    @media (max-width: 650px) {
+      main {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-container">
+    <!-- Semantic Header -->
+    <header>
+      <h1>ABES College Admission 2026</h1>
+    </header>
+
+    <!-- Semantic Main Content -->
+    <main>
+      <section aria-labelledby="courses-heading">
+        <h2 id="courses-heading">Courses and Fees</h2>
+
+        <table>
+          <caption>Available Courses</caption>
+          <thead>
+            <tr>
+              <th scope="col">Course</th>
+              <th scope="col">Seats</th>
+              <th scope="col">Fees</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>B.Tech CSE</td>
+              <td>120</td>
+              <td>&#8377;90,000</td>
+            </tr>
+            <tr>
+              <td>BCA</td>
+              <td>60</td>
+              <td>&#8377;45,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section aria-label="Student Application">
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Application Form</legend>
+
+            <div class="form-group">
+              <label for="student-name">Name:</label>
+              <input 
+                type="text" 
+                id="student-name" 
+                name="name" 
+                required 
+                minlength="2" 
+                aria-required="true">
+            </div>
+
+            <div class="form-group">
+              <label for="student-email">Email:</label>
+              <input type="email" 
+                id="student-email" 
+                name="email" 
+                required 
+                aria-required="true">
+            </div>
+
+            <div class="form-group">
+              <label for="course-select">Course:</label>
+              <select id="course-select" name="course" required>
+                <option value="btech-cse" selected>B.Tech CSE</option>
+                <option value="bca">BCA</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="statement">Statement:</label>
+              <textarea 
+                id="statement" 
+                name="statement" 
+                rows="3" 
+                required 
+                minlength="10" 
+                aria-required="true"></textarea>
+            </div>
+
+            <button type="submit">Apply</button>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <!-- Semantic Footer -->
+    <footer>
+      &copy; 2026 ABES College
+    </footer>
+  </div>
+
+</body>
+</html>

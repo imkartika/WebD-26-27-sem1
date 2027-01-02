@@ -1,0 +1,82 @@
+<html>
+<head>
+<title>Student Registration Form</title>
+</head>
+<body>
+    <p>
+        NAME: KARTIKA MOGHA<br>
+        ADM NO: 2026B02310081
+    </p>
+    <h2>Web Designing Experiment 05</h2>
+
+    <form action="#" method="post"
+        style="width:350px; border:1px solid black; padding:20px; margin:20px auto; text-align:center;">
+        <h3><u>Student Registration Form</u></h3>
+
+        <div class="form-group">
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Full Name">
+        </div>
+        <br>
+
+        <div class="form-group">
+            <label for="firstname">First Name:</label>
+            <input type="text" id="firstname" name="firstname" placeholder="First Name">
+        </div>
+        <br>
+
+        <div class="form-group">
+            <label for="lastname">Last Name:</label>
+            <input type="text" id="lastname" name="lastname" placeholder="Last Name">
+        </div>
+        <br>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Email">
+        </div>
+        <br>
+
+        <div class="form-group">
+            <label for="contactnumber">Contact Number:</label>
+            <input type="tel" id="contactnumber" name="contactnumber" placeholder="Contact Number">
+        </div>
+        <br>
+
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Password">
+        </div>
+        <br>
+
+        <label for="selectcourse">Select Course:</label>
+        <select id="selectcourse" name="course">
+            <option value="B.Tech Core">B.Tech Core</option>
+            <option value="B.Tech AIML">B.Tech AIML</option>
+            <option value="B.Tech ECE">B.Tech ECE</option>
+            <option value="B.Tech ELCE">B.Tech ELCE</option>
+            <option value="B.Tech Mechanical">B.Tech Mechanical</option>
+            <option value="B.Tech Civil">B.Tech Civil</option>
+        </select>
+        <br><br>
+
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="40"></textarea>
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+    </form>
+</body>
+</html>
